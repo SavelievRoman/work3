@@ -1,0 +1,183 @@
+body {
+    background-color: rgb(89, 173, 212);
+}
+header {
+    background: linear-gradient(to right, #0057b7, #ffd700);
+    display:flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+header img {
+    margin-right: 20px;
+    border-radius: 8px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #003366;
+    background-color: #ffd700;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #003366;
+    color: #ffd700;
+}
+
+/* Заголовки */
+h1 {
+    text-align: center;
+    color: #0057b7;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #003366;
+}
+
+/* Розділювач */
+hr {
+    border: none;
+    height: 3px;
+    background-color: #ffd700;
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Основний блок */
+article {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-left: 6px solid #0057b7;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Дата */
+small {
+    color: #666;
+}
+
+/* Параграфи */
+p {
+    line-height: 1.6;
+}
+
+/* Футер */
+footer, 
+body > p:last-child {
+    background-color: #0057b7;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Адаптивність */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+}
+/* Таблиця розкладу */
+.schedule {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+}
+
+.schedule th {
+    background-color: #0057b7;
+    color: white;
+    padding: 10px;
+}
+
+.schedule td {
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 8px;
+}
+
+.schedule tr:nth-child(even) {
+    background-color: #f2f6ff;
+}
+
+.schedule tr:hover {
+    background-color: #ffd700;
+    transition: 0.3s;
+}
+/* Контейнер новин */
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Картка новини */
+.news-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: scale(1.03);
+}
+
+/* Зображення */
+.news-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+/* Текст */
+.news-content {
+    padding: 15px;
+}
+
+.news-content h3 {
+    color: #0057b7;
+    margin-bottom: 5px;
+}
+
+.news-content .date {
+    font-size: 0.85em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    color: #333;
+}

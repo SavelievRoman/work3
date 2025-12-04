@@ -1,0 +1,162 @@
+/* Широкий заголовок новини */
+article h2 {
+    width: 100%;
+    font-size: 28px;
+    text-align: center;
+    color: #0057b7;
+}
+
+/* Рядок з датою і тегами */
+article small {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+/* Абзаци на всю ширину */
+article p {
+    max-width: 100%;
+    text-align: justify;
+}
+
+/* Прибрати обмеження ширини конкретно для цієї новини */
+article {
+    max-width: 100%;
+}
+article {
+    border: 2px solid #0057b7;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 4px 4px 0 #ffd700;
+}
+/* Картка новини з рамкою */
+.news-card {
+    background-color: white;
+    border: 2px solid #0057b7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 3px 3px 0 #ffd700;
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    border-color: #ffd700;
+    box-shadow: 3px 3px 0 #0057b7;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+body {
+    background-color: rgb(89, 173, 212);
+}
+header {
+    background: linear-gradient(to right, #0057b7, #ffd700);
+    
+}
+/* Таблиця як плитка */
+.schedule {
+    border-collapse: collapse;
+    border: 3px solid #0057b7;
+}
+
+/* Комірки */
+.schedule th,
+.schedule td {
+    border: 2px solid #0057b7;
+    padding: 10px;
+}
+
+/* Заголовки */
+.schedule th {
+    background-color: #ffd700;
+    color: #003366;
+}
+/* Меню як жовті комірки */
+nav ul li a {
+    display: inline-block;
+    background-color: #ffd700;
+    color: #003366;
+    padding: 10px 16px;
+    border: 2px solid #0057b7;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    min-width: 90px;
+    transition: 0.3s;
+}
+
+/* При наведенні */
+nav ul li a:hover {
+    background-color: #0057b7;
+    color: #ffd700;
+    border-color: #ffd700;
+}
+
+/* Відступи між комірками */
+nav ul li {
+    margin: 6px;
+}
+/* Заголовок "Новини факультету" */
+h1 {
+    background: linear-gradient(to right, #0057b7, #ffd700);
+    color: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0 #003366;
+    margin: 20px auto;
+    width: fit-content;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+/* Фон контейнера новин */
+.news-container {
+    background: linear-gradient(to bottom, #0057b7, #ffd700);
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px auto;
+}
+.news-card {
+    background-color: white;
+}
+/* Синьо-жовтий фон для H1 */
+h1 {
+    display: inline-block;
+    background: linear-gradient(to right, #0057b7, #ffd700);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 0 #003366;
+}
+
+/* Фон за підзаголовком */
+h1 + p {
+    display: inline-block;
+    background-color: #ffd700;
+    color: #003366;
+    padding: 6px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Фон за h2 */
+article h2 {
+    display: inline-block;
+    background: linear-gradient(to right, #0057b7, #ffd700);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+
+/* Фон за датою */
+article small {
+    display: inline-block;
+    background-color: #ffd700;
+    color: #003366;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
